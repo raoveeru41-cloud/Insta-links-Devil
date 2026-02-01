@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Devil Veer | Official Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #b31217, #e52d27);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 400px;
+      margin: auto;
+      padding: 30px 15px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 15px 0 5px;
+      font-size: 26px;
+    }
+
+    p {
+      margin: 0 0 25px;
+      opacity: 0.9;
+    }
+
+    .link {
+      display: block;
+      background: #000;
+      color: #fff;
+      text-decoration: none;
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 10px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .link:hover {
+      background: #1db954;
+      transform: scale(1.03);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="profile">
+      <img src="profile.jpg" alt="Devil Veer">
+    </div>
+
+    <h1>Devil Veer</h1>
+    <p>Haryanvi Artist 🎤</p>
+
+    <a class="link" href="https://www.instagram.com/devilveer01?igsh=MTVkcWF1MXV1OWV6aw==" target="_blank">📸 Instagram</a>
+    <a class="link" href=''https://youtube.com/@devilveer1?si=Vv-qWBQWm_uvZG__ " target="_blank">▶️ YouTube</a>
+    <a class="link" href=" https://open.spotify.com/artist/5xddxXOt19IXTSOaMKprE3?si=WzCvFFsjRWmm80QAow5CPA" target="_blank">🎵 Spotify</a>
+    <a class="link" href="http://itunes.apple.com/album/id/1866423034" target="_blank">🍎 Apple Music</a>
+
+ 
+    <footer>
+      © 2026 Devil Veer 
+    </footer>
+
+  </div>
+
+</body>
+</html>
